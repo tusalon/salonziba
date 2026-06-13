@@ -1,6 +1,6 @@
 // sw.js - Service Worker para Salón Zibá
 
-const CACHE_NAME = 'salonziba-v1';
+const CACHE_NAME = 'salonziba-v53';
 const urlsToCache = [
   '/salonziba/',
   '/salonziba/index.html',
